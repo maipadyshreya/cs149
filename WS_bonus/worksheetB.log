@@ -1,0 +1,56 @@
+    1  pwd
+    2  cd ~
+    3  cd Desktop/
+    4  mkdir cs149
+    5  git init
+    6  git remote add origin https://github.com/maipadyshreya/cs149.git
+    7  git config --global user.email "maipadyshreya@gmail.com"
+    8  git config --global user.name "Shreya Maipady"
+    9  cd WS_bonus
+   10  ls
+   11  git add .
+   12  ls -latr
+   13  history > cmds.log
+   14  git add .
+   15  git commit -m "First commit" -a
+   16  git branch
+   17  git push -u origin main
+   18  git branch -M main
+   19  git push -u origin main
+   20  cd ~
+   21  git clone git://g.csail.miy.edu/xv6-labs-2023
+   22  git clone git://g.csail.mit.edu/xv6-labs-2023
+   23  cd xv6-labs-2023
+   24  make qemu
+   25  sudo apt update
+   26  sudo apt install gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu qemu-system-misc
+   27  make qemu
+   28  nano user/sleep.c
+   29  nano user/echo.c
+   30  nano user/grep.c
+   31  nano user/rm.c
+   32  nano user/sleep.c
+   33  nano user/echo.c
+   34  nano user/sleep.c
+   35  make qemu
+   36  nano Mkaefile
+   37  rm Mkaefile
+   38  nano Makefile
+   39  make qemu
+   40  [200~nano -l Makefile~
+   41  nano -l Makefile
+   42  make qemu
+   43  nano -l Makefile
+   44  git checkout -- Makefile
+   45  make qemu
+   46  nano Makefile
+   47  make qemu
+   48  make clean
+   49  make qemu
+   50  ls user/sleep.c
+   51  nano Makefile
+   52  make clean
+   53  make qemu
+   54  ./grade-lab-util sleep
+   55  make GRADEFLAGS=sleep grade
+   56  history > worksheetB.log
